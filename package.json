@@ -1,0 +1,23 @@
+{
+  "name": "android-reverse-engineering-skill-pi",
+  "version": "0.1.0",
+  "description": "Pi-adapted Android reverse engineering skill for decompiling APK/XAPK/JAR/AAR files and extracting API usage.",
+  "keywords": [
+    "pi-package",
+    "pi-skill",
+    "android",
+    "reverse-engineering",
+    "apk",
+    "jadx"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill"
+  },
+  "pi": {
+    "skills": [
+      "./.pi/skills"
+    ]
+  }
+}
